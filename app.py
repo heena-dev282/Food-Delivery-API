@@ -297,8 +297,7 @@ def get_menu(restaurant_id):
     ).fetchone()
 
     if not restaurant:
-   
-     db.close()
+        db.close()
         return jsonify({"error": "Restaurant not found"}), 404
 
     items = db.execute("""
