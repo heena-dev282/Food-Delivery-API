@@ -684,6 +684,22 @@ def make_payment(order_id):
 
 # ---------------- START SERVER ----------------
 
+init_db()
+
 if __name__ == "__main__":
-    init_db()
-    app.run(debug=True)
+    app.run()
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+# ---------------- START SERVER ----------------
