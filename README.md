@@ -1,89 +1,88 @@
-Food Delivery Management API
+# Food Delivery API
 
-1. Project Overview
+A backend REST API for a food delivery application built using Python, Flask, and SQLite.
 
-The Food Delivery Management API is a backend application developed using Python and Flask. It allows users to register, log in, browse restaurants, view food menus, add food items to their cart, place orders, track order status, and make demo payments.
-
-2. Technologies Used
-
+## Technologies Used
 - Python
 - Flask
 - SQLite
 - REST API
-- Werkzeug Security
-- Visual Studio Code
+- GitHub
+- Render
 
-3. Features
+## Features
+1. User Registration and Login
+2. User Authentication
+3. Restaurant Management
+4. Menu Management
+5. Food Categories
+6. Cart Management
+7. Order Creation
+8. Order Status Management
+9. Customer Order History
+10. Address Management
+11. Delivery Status Management
+12. Search and Filtering
+13. Role-Based Access Control
+14. Restaurant Order Management
 
-- User Registration and Login
-- Secure Password Hashing
-- Token-Based Authentication
-- User Profile Management
-- Restaurant Management
-- Food Menu Management
-- Shopping Cart Management
-- Order Placement
-- Order Tracking
-- Order Status Updates
-- Demo Payment
-- User Logout
+## User Roles
+- Customer
+- Restaurant
+- Delivery Partner
+- Admin
 
-4. API Endpoints
+## API Endpoints
 
-Method| Endpoint| Description
-POST| /register| Register a new user
-POST| /login| User login
-GET| /profile| View user profile
-POST| /logout| User logout
-GET| /restaurants| View restaurants
-POST| /restaurants| Add restaurant
-GET| /restaurants/1/menu| View restaurant menu
-POST| /menu| Add food item
-DELETE| /menu/1| Delete food item
-GET| /cart| View cart
-POST| /cart/add| Add item to cart
-DELETE| /cart/remove/1| Remove cart item
-POST| /orders| Place order
-GET| /orders| View all orders
-GET| /orders/1| View single order
-PUT| /orders/1/status| Update order status
-POST| /orders/1/pay| Make demo payment
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | / | API home |
+| GET | /restaurants | Get restaurants |
+| GET | /categories | Get food categories |
+| GET | /restaurants/1/menu | Get restaurant menu |
+| POST | /register | Register user |
+| POST | /login | User login |
+| POST | /logout | User logout |
+| GET | /profile | User profile |
 
-5. Database
-
-The project uses SQLite with the following tables:
-
+## Database
+The project uses SQLite to store:
 - Users
-- Tokens
+- Authentication tokens
 - Restaurants
-- Menu Items
-- Cart Items
+- Food categories
+- Menu items
+- Cart items
 - Orders
-- Order Items
+- Order items
+- Addresses
 
-6. Authentication
+## Live API
+https://food-delivery-api-57s1.onrender.com
 
-The API uses token-based authentication. Passwords are securely hashed using Werkzeug. Protected endpoints require a valid Bearer token.
+## GitHub Repository
+https://github.com/heena-dev282/Food-Delivery-API
 
-7. How to Run the Project
+## Installation
 
-1. Install Python.
-2. Install Flask:
-   "pip install flask"
-3. Open the project folder in VS Code.
-4. Run:
-   "python app.py"
-5. Open the API at:
-   "http://127.0.0.1:5000/"
+1. Clone the repository.
+2. Install dependencies:
 
-8. Testing
+```bash
+pip install -r requirements.txt
+```
 
-The API endpoints were tested using PowerShell commands in the VS Code terminal.
+3. Run the application:
 
-Successful tests include registration, login, profile retrieval, restaurant and menu operations, cart management, order placement, order tracking, payment simulation, and logout.
+```bash
+python app.py
+```
 
-9. Conclusion
+## Developed As
+InternStudio Backend Development Internship – Project 2
 
-The Food Delivery Management API provides backend functionality for a food ordering system. It demonstrates REST API development, database connectivity, authentication, CRUD operations, and order management using Python and Flask.
 
-Project: InternStudio Backend Development Internship – Project 2
+
+
+
+
